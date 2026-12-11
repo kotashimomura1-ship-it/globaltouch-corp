@@ -7,6 +7,8 @@
 <meta name="claude:search" content="美容の可能性を追求する会社のコーポレートサイト。夜明けの東京を見下ろすサロンの窓辺のフィルム写真から始まり、スクロールで4事業の写真の場面へ切り替わり、公的データのグラフで美容の市場の広がりを示し、ヘアサロン、企業のヘアメイク、館内サロンと訪問美容、美容師のマッチングの4事業、代表、沿革、採用、会社概要、問い合わせを載せる。白地に墨色と夕焼けのローズ色の、映画のような落ち着いたデザイン。">
 <meta name="description" content="美容の可能性を追求する会社、グローバルタッチ株式会社（東京都港区）。麻布十番のヘアサロンTerminal#10、ヘアメイクブランド統一監修、おとどけ美容、美容師と現場をつなぐ「美容の出番」を運営しています。">
 <script>if(location.hash==="#diag")location.replace("salon-owners/#diag");</script>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
@@ -44,7 +46,8 @@ p{margin:0 0 1em}a{color:var(--acc);text-underline-offset:3px}
 header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
 header.solid{background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line)}
 .hd{display:flex;align-items:center;gap:20px;min-height:68px}
-.logo{color:var(--ink);text-decoration:none;font-weight:500;letter-spacing:.1em;white-space:nowrap}
+.logo{color:var(--ink);text-decoration:none;font-weight:500;letter-spacing:.1em;white-space:nowrap;display:flex;align-items:center;gap:12px}.logo img{height:34px;width:auto;transition:transform .4s}.logo:hover img{transform:rotate(45deg)}
+:root[data-theme=dark] .logo img{filter:invert(1)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo img{filter:invert(1)}}
 .logo small{display:block;font:500 11px/1 "Cormorant Garamond",serif;letter-spacing:.2em;color:var(--sub);margin-top:5px}
 nav{margin-left:auto;display:flex;gap:2px;overflow-x:auto}
 nav a{flex:none;color:var(--ink);text-decoration:none;font-size:13.5px;padding:10px 10px;position:relative}
@@ -54,7 +57,7 @@ nav a.cta{border:1px solid var(--ink);padding:9px 18px;margin-left:8px;transitio
 @media(max-width:900px){nav a:not(.cta){display:none}}
 </style>
 <header id="hdr"><div class="wrap hd">
-  <a class="logo" href="#top">グローバルタッチ株式会社<small>GLOBAL TOUCH Inc.</small></a>
+  <a class="logo" href="#top"><img src="img/logo-mark.png" alt="" width="44" height="33"><span>グローバルタッチ株式会社<small>GLOBAL TOUCH Inc.</small></span></a>
   <nav aria-label="メインメニュー"><a href="#possibility">美容の可能性</a><a href="#business">事業</a><a href="#founder">代表</a><a href="#history">沿革</a><a href="#recruit">採用</a><a href="#company">会社概要</a><a class="cta" href="#contact">お問い合わせ</a></nav>
 </div></header>
 
@@ -424,6 +427,7 @@ blockquote{margin:0 0 28px;font-size:clamp(22px,2.6vw,30px);line-height:1.6;font
 </style>
 <section class="band" id="company" style="background:var(--bg2)"><div class="wrap">
   <span class="en">Company</span><h2>会社概要</h2>
+  <img src="img/logo.png" alt="GLOBAL TOUCH のロゴ" style="display:block;width:min(320px,70%);height:auto;margin:36px 0 8px">
   <table class="ctable">
     <tr><th>商号</th><td>グローバルタッチ株式会社（GLOBAL TOUCH Inc.）</td></tr>
     <tr><th>代表者</th><td>代表取締役 下村 亨太</td></tr>
@@ -448,7 +452,7 @@ blockquote{margin:0 0 28px;font-size:clamp(22px,2.6vw,30px);line-height:1.6;font
 .direct p{margin:0 0 4px;font-size:13px;color:#b8b0ab}.direct .big{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:300;text-decoration:none;margin-bottom:22px;overflow-wrap:anywhere}
 @media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
 footer{background:#1e1c1b;color:#8f8782;font-size:12.5px;padding:26px 0;border-top:1px solid #34302d}
-.ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
 </style>
 <section class="band contact" id="contact"><div class="wrap">
   <span class="en">Contact</span><h2>お問い合わせ</h2>
@@ -461,7 +465,7 @@ footer{background:#1e1c1b;color:#8f8782;font-size:12.5px;padding:26px 0;border-t
     </div>
   </div>
 </div></section>
-<footer><div class="wrap ft"><span>© 2026 GLOBAL TOUCH Inc.</span><span>東京都港区三田1-6-5</span></div></footer>
+<footer><div class="wrap ft"><img src="img/logo-white.png" alt="GLOBAL TOUCH" style="height:64px;width:auto;opacity:.9"><span>© 2026 GLOBAL TOUCH Inc.</span><span>東京都港区三田1-6-5</span></div></footer>
 
 <script>
 {
