@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ヘアメイクブランド統一監修｜グローバルタッチ株式会社</title>
+<meta name="claude:search" content="企業スタッフの髪型・髪色・メイクをブランドの基準にそろえる、ヘアメイクブランド統一監修のサービスページ。導入前と導入後を見比べるスライダー、導入の流れの図、3つの料金プラン、監修者紹介、問い合わせを載せる。白地に墨色とローズ色の、フィルム写真を使った落ち着いたデザイン。">
+<meta name="description" content="企業スタッフのヘアメイクをブランドに合わせて統一する「ヘアメイクブランド統一監修」。ヒアリングから研修、写真付きガイドブック、月額監修まで。グローバルタッチ株式会社。">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, trustworthy, corporate — a proposal a hotel or airline manager can forward upward
+   IDEA: the same film-photo essay as the company site, focused on one change: scattered looks becoming one brand
+   PICTURE: full-bleed film photo of unified staff; a large before/after slider as the centrepiece
+   COLOUR and TYPE: white / ink #1e1c1b / dusk rose #b0566c; Noto Sans JP + Cormorant Garamond captions
+   LAYOUT: hero, issues, before/after, effects, flow, plans, who it suits, supervisor, FAQ, contact */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141312);--bg2:light-dark(#f6f3f1,#1c1a19);--ink:light-dark(#1e1c1b,#efebe8);--sub:light-dark(#66605c,#aaa29d);--line:light-dark(#e5dfdb,#34302d);--acc:light-dark(#b0566c,#e39aac);--acc2:light-dark(#f6e9ec,#2c2024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.9 "Noto Sans JP","Hiragino Sans",sans-serif;letter-spacing:.04em;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.45;letter-spacing:.06em;text-wrap:balance;word-break:auto-phrase;margin:0}
+h2{font-size:clamp(26px,3.2vw,38px)}h3{font-size:clamp(18px,1.8vw,21px)}
+p{margin:0 0 1em}a{color:var(--acc);text-underline-offset:3px}
+.en{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;letter-spacing:.08em;color:var(--acc);font-size:18px;display:block;margin-bottom:10px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,120px) 0}
+.lead{color:var(--sub);max-width:40em;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 26px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-size:15px;letter-spacing:.08em;transition:background .25s,color .25s}
+.btn::after{content:"→";transition:transform .25s}.btn:hover{background:var(--ink);color:var(--bg)}.btn:hover::after{transform:translateX(4px)}
+.btn.fill{background:var(--ink);color:var(--bg)}.btn.fill:hover{background:var(--acc);border-color:var(--acc)}
+.small{font-size:13px;color:var(--sub)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
+header.solid{background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line)}
+.hd{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{color:var(--ink);text-decoration:none;font-weight:500;letter-spacing:.1em;white-space:nowrap;display:flex;align-items:center;gap:12px}
+.logo img{height:34px;width:auto;transition:transform .4s}.logo:hover img{transform:rotate(45deg)}
+.logo small{display:block;font:500 11px/1 "Cormorant Garamond",serif;letter-spacing:.2em;color:var(--sub);margin-top:5px}
+nav{margin-left:auto;display:flex;gap:2px;overflow-x:auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:13.5px;padding:10px;position:relative}
+nav a:not(.cta)::after{content:"";position:absolute;left:10px;right:10px;bottom:5px;height:1px;background:var(--acc);transform:scaleX(0);transition:transform .25s}
+nav a:not(.cta):hover::after{transform:scaleX(1)}
+nav a.cta{border:1px solid var(--ink);padding:9px 18px;margin-left:8px;transition:background .25s,color .25s}nav a.cta:hover{background:var(--ink);color:var(--bg)}
+@media(max-width:900px){nav a:not(.cta){display:none}}
+</style>
+<header id="hdr"><div class="wrap hd">
+  <a class="logo" href="../"><img src="../img/logo-mark.png" alt=""><span>グローバルタッチ株式会社<small>GLOBAL TOUCH Inc.</small></span></a>
+  <nav aria-label="メニュー"><a href="#change">変化</a><a href="#effect">効果</a><a href="#flow">導入の流れ</a><a href="#plan">プラン</a><a href="#supervisor">監修者</a><a class="cta" href="#contact">無料で相談する</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;height:100vh;height:100svh;min-height:580px;overflow:hidden;background:#d9c7c2}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% 50%;animation:kb 22s ease-out forwards}
+@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(250 244 241/.9) 0%,rgb(250 244 241/.62) 40%,rgb(250 244 241/.05) 70%)}
+.hcopy{position:absolute;z-index:2;left:max(6vw,20px);top:50%;transform:translateY(-45%);max-width:min(600px,88vw);color:#1e1c1b}
+.hcopy .en{color:#8a3f52;font-size:20px}
+.hcopy .k{font-size:13px;letter-spacing:.2em;margin-bottom:18px;display:block}
+.hcopy h1{font-size:clamp(28px,3.8vw,48px);font-weight:400;line-height:1.38;margin-bottom:20px}
+.hcopy p{color:#3a3532;max-width:30em}
+.hcopy .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hcopy .btn{border-color:#1e1c1b;color:#1e1c1b;background:rgb(255 255 255/.6)}.hcopy .btn.fill{background:#1e1c1b;color:#fff}
+@media(max-width:700px){.hero::after{background:linear-gradient(180deg,rgb(250 244 241/.92) 0%,rgb(250 244 241/.7) 52%,transparent 85%)}.hcopy{top:96px;transform:none}}
+</style>
+<section class="hero">
+  <img src="../img/hairmake-after.webp" alt="同じまとめ髪と身だしなみでそろったホテルの受付スタッフ">
+  <div class="hcopy">
+    <span class="en">Hair &amp; make-up branding</span>
+    <span class="k">ヘアメイクブランド統一監修</span>
+    <h1>スタッフの身だしなみを、<br>企業ブランドの一部に。</h1>
+    <p>企業が大切にしている言葉を、髪型・髪色・メイクの基準に落とし込み、研修と写真付きガイドブックで全スタッフにそろえます。大手航空会社の客室乗務員にヘアメイクを教えてきた美容師が監修します。</p>
+    <div class="btns"><a class="btn fill" href="#contact">無料で相談する</a><a class="btn" href="#change">導入前と導入後を見る</a></div>
+  </div>
+</section>
+
+<style>
+.issues{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:40px}
+.issue{padding:24px 20px 24px 0;transition:background .25s}.issue+.issue{padding-left:20px;border-left:1px solid var(--line)}
+.issue:hover{background:var(--acc2)}
+.issue span{font:italic 500 22px "Cormorant Garamond",serif;color:var(--acc)}.issue p{margin:6px 0 0;font-size:15px}
+@media(max-width:860px){.issues{grid-template-columns:repeat(2,minmax(0,1fr))}.issue:nth-child(3){padding-left:0;border-left:0}.issue:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:480px){.issues{grid-template-columns:minmax(0,1fr)}.issue+.issue{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+</style>
+<section class="band"><div class="wrap">
+  <span class="en">Issues</span>
+  <h2>見た目の基準が、人によって違っていませんか。</h2>
+  <div class="issues">
+    <div class="issue rv"><span>01</span><p>髪型や髪色がスタッフごとにばらばらで、ブランドの印象がそろわない</p></div>
+    <div class="issue rv"><span>02</span><p>身だしなみの指導が、指導する人の感覚に任されている</p></div>
+    <div class="issue rv"><span>03</span><p>新人に「きちんとした髪型」が言葉だけでは伝わらない</p></div>
+    <div class="issue rv"><span>04</span><p>施設や制服は上質なのに、スタッフの見た目が追いついていない</p></div>
+  </div>
+</div></section>
+
+<style>
+#change{background:var(--bg2)}
+.ba{position:relative;aspect-ratio:4/3;max-height:78vh;margin:40px auto 0;overflow:hidden;user-select:none;touch-action:pan-y;background:#cfc2bd}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .before{clip-path:inset(0 50% 0 0)}
+.ba-l,.ba-r{position:absolute;top:14px;z-index:3;font:italic 500 15px "Cormorant Garamond",serif;letter-spacing:.1em;background:rgb(255 255 255/.88);color:#1e1c1b;padding:5px 12px}
+.ba-l{left:14px}.ba-r{right:14px}
+.ba-bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;z-index:2;transform:translateX(-1px);pointer-events:none}
+.ba-bar i{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;font-style:normal;color:#1e1c1b;font-size:18px;box-shadow:0 2px 14px rgb(0 0 0/.25)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:28px}
+.cmp div{border-top:1px solid var(--ink);padding-top:16px}.cmp b{font-weight:500;display:block;margin-bottom:6px}
+.cmp ul{margin:0;padding-left:1.2em;font-size:14.5px;color:var(--sub)}.cmp .after b{color:var(--acc)}
+@media(max-width:640px){.cmp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="change"><div class="wrap">
+  <span class="en">Before / After</span>
+  <h2>ばらばらだった身だしなみが、<br>ブランドの基準でそろう。</h2>
+  <p class="lead">同じ制服でも、髪型・髪色・メイクがそろうだけで、清潔感と安心感が大きく変わります。真ん中の丸を左右に動かして見比べてください。</p>
+  <div class="ba rv">
+    <img src="../img/hairmake-after.webp" alt="導入後：同じまとめ髪と髪色にそろったスタッフ">
+    <img class="before" id="bb" src="../img/hairmake-before.webp" alt="導入前：髪型も髪色もばらばらのスタッフ">
+    <span class="ba-l">Before　導入前</span><span class="ba-r">After　導入後</span>
+    <div class="ba-bar" id="bar"><i>⇆</i></div>
+    <input type="range" min="0" max="100" value="50" id="rng" aria-label="導入前と導入後を見比べる">
+  </div>
+  <div class="cmp">
+    <div><b>導入前</b><ul><li>髪型・髪色・メイクが人それぞれ</li><li>注意の基準が指導する人によって違う</li><li>お客様に、統一感のない印象を与える</li></ul></div>
+    <div class="after"><b>導入後</b><ul><li>ブランドに合わせた髪型・髪色・メイクの基準がある</li><li>写真付きガイドブックで、誰でも同じ基準で指導できる</li><li>きちんとそろった姿が、安心感と信頼につながる</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.eff{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:40px}
+.ef{border-top:1px solid var(--ink);padding-top:18px;transition:transform .25s}.ef:hover{transform:translateY(-4px)}
+.ef span{font:italic 500 15px "Cormorant Garamond",serif;letter-spacing:.12em;color:var(--acc)}.ef h3{margin:6px 0 8px}.ef p{font-size:14px;color:var(--sub);margin:0}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:clamp(48px,6vw,80px)}
+.duo .ph{aspect-ratio:4/3;overflow:hidden}.duo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}.duo .ph:hover img{transform:scale(1.04)}
+@media(max-width:900px){.eff{grid-template-columns:repeat(2,minmax(0,1fr))}.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="effect"><div class="wrap">
+  <span class="en">Effect</span>
+  <h2>見た目がそろうと、会社が変わる。</h2>
+  <div class="eff">
+    <div class="ef rv"><span>First impression</span><h3>第一印象が上がる</h3><p>お客様が最初に目にするスタッフの姿が、ブランドの印象をつくります。</p></div>
+    <div class="ef rv"><span>Prestige</span><h3>施設の格が上がる</h3><p>上質な空間や制服に、スタッフの見た目が追いつきます。</p></div>
+    <div class="ef rv"><span>Less burden</span><h3>指導の負担が減る</h3><p>写真付きの基準があるので、感覚に頼った注意がいらなくなります。</p></div>
+    <div class="ef rv"><span>Onboarding</span><h3>新人教育が早くなる</h3><p>入社した日から、ガイドブックで同じ基準を共有できます。</p></div>
+  </div>
+  <div class="duo">
+    <div class="ph rv"><img src="../img/biz-hairmake.webp" alt="研修で、スタッフのまとめ髪を整える美容師の手元" loading="lazy"></div>
+    <div class="rv"><span class="en">Training</span><h3 style="font-size:clamp(22px,2.4vw,28px);margin-bottom:14px">現場で、一人ひとりの髪に触れて教える。</h3><p class="lead" style="margin-top:0">研修では、美容師が実際にスタッフの髪を整えながら、自分で再現できるところまでお伝えします。髪質や長さが違っても同じ印象に近づける方法を、その場で一人ずつ確認します。</p></div>
+  </div>
+</div></section>
+
+<style>
+#flow{background:var(--bg2)}
+.flow{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink)}
+.flow li{position:relative;padding:22px 20px 24px 0;display:flex;flex-direction:column;gap:4px;transition:background .25s}
+.flow li+li{padding-left:20px;border-left:1px solid var(--line)}
+.flow li::after{content:"";position:absolute;right:-6px;top:-6px;width:11px;height:11px;border-radius:50%;background:var(--bg2);border:1px solid var(--ink);z-index:1}
+.flow li:last-child::after{display:none}.flow li:hover{background:var(--acc2)}
+.flow span{font:italic 500 24px "Cormorant Garamond",serif;color:var(--acc)}.flow b{font-weight:500;font-size:16.5px}.flow small{font-size:13.5px;color:var(--sub);line-height:1.7}
+@media(max-width:900px){.flow{grid-template-columns:minmax(0,1fr)}.flow li+li{padding-left:0;border-left:0;border-top:1px solid var(--line)}.flow li::after{display:none}}
+</style>
+<section class="band" id="flow"><div class="wrap">
+  <span class="en">Flow</span>
+  <h2>導入の流れ</h2>
+  <p class="lead">ヒアリングとお見積もりは無料です。事前の打ち合わせはオンラインでも行えます。</p>
+  <ol class="flow">
+    <li class="rv"><span>01</span><b>ヒアリング</b><small>ブランドの方向性と、大切にしている言葉を伺います。</small></li>
+    <li class="rv"><span>02</span><b>ヘアメイク案のご提案</b><small>言葉を、髪型・髪色・メイクの具体的な基準に落とし込みます。</small></li>
+    <li class="rv"><span>03</span><b>ご承認</b><small>修正があれば、再提案して基準を固めます。</small></li>
+    <li class="rv"><span>04</span><b>研修とガイドブック</b><small>研修で全スタッフにそろえ、写真付きガイドブックを作成します。</small></li>
+    <li class="rv"><span>05</span><b>続ける</b><small>月額監修と年1〜2回の研修で、そろった状態を保ちます。</small></li>
+  </ol>
+</div></section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;border:1px solid var(--line)}
+.pl{padding:clamp(22px,2.6vw,34px);display:flex;flex-direction:column;gap:10px;border-right:1px solid var(--line);transition:background .25s}
+.pl:last-child{border-right:0}.pl:hover{background:var(--acc2)}
+.pl.rec{background:var(--ink);color:var(--bg)}.pl.rec:hover{background:var(--ink)}.pl.rec .small,.pl.rec li{color:color-mix(in srgb,var(--bg) 75%,transparent)}
+.pl .tag{font:italic 500 15px "Cormorant Garamond",serif;letter-spacing:.12em;color:var(--acc)}.pl.rec .tag{color:#e39aac}
+.pl h3{font-size:20px}.pl .yen{font-size:clamp(30px,3.2vw,40px);font-weight:300;white-space:nowrap;line-height:1.2}.pl .yen small{font-size:.42em;margin-left:4px}
+.pl ul{margin:4px 0 0;padding-left:1.2em;font-size:14px;color:var(--sub)}.pl li{padding:3px 0}
+.extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1px solid var(--line);border-top:0}
+.extra div{padding:20px 24px;transition:background .25s}.extra div+div{border-left:1px solid var(--line)}.extra div:hover{background:var(--acc2)}
+.extra b{font-weight:500}.extra p{margin:4px 0 0;font-size:14px;color:var(--sub)}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}.pl{border-right:0;border-bottom:1px solid var(--line)}.extra{grid-template-columns:minmax(0,1fr)}.extra div+div{border-left:0;border-top:1px solid var(--line)}}
+</style>
+<section class="band" id="plan"><div class="wrap">
+  <span class="en">Plan</span>
+  <h2>プランと料金</h2>
+  <p class="lead">料金はすべて税別です。企業の規模や人数に合わせてお見積もりします。</p>
+  <div class="plans">
+    <div class="pl rv"><span class="tag">Light</span><h3>ライト研修</h3><div class="yen">25<small>万円〜</small></div><p class="small">まずは身だしなみの基準を共有したい企業に。</p><ul><li>半日の研修を1回</li><li>現状の身だしなみのチェック</li></ul></div>
+    <div class="pl rec rv"><span class="tag">Recommended — Branding</span><h3>ブランディング</h3><div class="yen">50<small>万円〜</small></div><p class="small">ブランドに合わせた基準づくりから行う、主力のプラン。</p><ul><li>ブランドのヒアリング</li><li>ヘアメイク案のご提案</li><li>研修 2回</li><li>写真付きガイドブックの作成</li></ul></div>
+    <div class="pl rv"><span class="tag">Total</span><h3>トータル監修</h3><div class="yen">100<small>万円〜</small></div><p class="small">アメニティまで含めて、ブランドの見た目を整えたい企業に。</p><ul><li>ブランディングの内容すべて</li><li>シャンプーなどアメニティの選定</li><li>月額監修込み</li></ul></div>
+  </div>
+  <div class="extra">
+    <div><b>月額監修　5万円／月</b><p>オンラインでの身だしなみチェックと、ガイドブックの更新。ブランディング以上をご依頼の企業のみご利用いただけます。</p></div>
+    <div><b>定期研修・アメニティの卸　お見積もり</b><p>新人研修などは年1〜2回の定期研修でお受けします。東京都外での研修は、交通費・宿泊費を別途いただきます。</p></div>
+  </div>
+</div></section>
+
+<style>
+.inds{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;padding:0;list-style:none}
+.inds li{border:1px solid var(--line);padding:10px 18px;font-size:15px;transition:border-color .2s,color .2s}.inds li:hover{border-color:var(--acc);color:var(--acc)}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <span class="en">For</span>
+  <h2>こんな業界の方に。</h2>
+  <ul class="inds"><li>ホテル・旅館</li><li>ゴルフ場</li><li>結婚式場</li><li>航空・接客業</li><li>テーマパーク</li><li>小売・サービスのチェーン本部</li></ul>
+  <p class="lead">チェーン本部に一度基準をつくれば、全国の店舗に同じ身だしなみを広げられます。</p>
+</div></section>
+
+<style>
+#supervisor{background:var(--bg2)}
+.sv{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:center}
+.sv .ph{aspect-ratio:1;overflow:hidden}.sv img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform 1.2s}.sv .ph:hover img{transform:scale(1.03)}
+.sv .name{font-size:24px;letter-spacing:.12em;margin:6px 0 2px}.sv .role{font-size:13px;color:var(--sub);margin-bottom:18px}
+.career{list-style:none;padding:0;margin:18px 0 0;font-size:14.5px;border-top:1px solid var(--line)}
+.career li{padding:10px 0;border-bottom:1px solid var(--line);transition:color .2s,padding .2s}.career li:hover{color:var(--acc);padding-left:6px}
+@media(max-width:860px){.sv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="supervisor"><div class="wrap sv">
+  <div class="ph rv"><img src="../img/founder.jpg" alt="監修者 下村亨太" loading="lazy"></div>
+  <div class="rv">
+    <span class="en">Supervisor</span>
+    <h2>監修者</h2>
+    <p class="name">下村 亨太</p>
+    <div class="role">グローバルタッチ株式会社 代表取締役 ／ 美容師歴22年 ／ Terminal#10 代表</div>
+    <p>ブランドを表す言葉があれば、それを髪型や髪色に落とし込めます。大手航空会社では「安心・あったか・明るく元気」というコンセプトに沿って、客室乗務員にヘアメイクを教えてきました。その経験を、あなたの会社の言葉で形にします。</p>
+    <ul class="career">
+      <li>大手航空会社 客室乗務員へのヘアメイク講師</li>
+      <li>数々のタレント・著名人のヘアメイクを担当</li>
+      <li>数々の大会で受賞</li>
+      <li>ヘアサロンのコンサルティングを担当</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.faq{margin-top:30px;border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;position:relative;font-weight:500;transition:color .2s}
+.faq summary::-webkit-details-marker{display:none}.faq summary:hover{color:var(--acc)}
+.faq summary::after{content:"+";position:absolute;right:6px;top:16px;font-size:24px;font-weight:300;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 20px;color:var(--sub);max-width:46em}
+</style>
+<section class="band"><div class="wrap">
+  <span class="en">Q&amp;A</span>
+  <h2>よくあるご質問</h2>
+  <div class="faq">
+    <details><summary>打ち合わせはオンラインでもできますか</summary><p>はい。ヒアリングや事前の打ち合わせはオンラインで行えます。研修は現地で行います。</p></details>
+    <details><summary>東京以外でもお願いできますか</summary><p>お受けしています。東京都外での研修は、交通費と宿泊費を別途いただきます。</p></details>
+    <details><summary>新しく入ったスタッフの研修はどうなりますか</summary><p>写真付きガイドブックで、入社した日から同じ基準を共有できます。対面での研修は、年1〜2回の定期研修でお受けします。</p></details>
+    <details><summary>月額監修だけを頼むことはできますか</summary><p>月額監修は、写真付きガイドブックをもとに身だしなみをチェックするため、ブランディング以上のプランをご依頼の企業のみご利用いただけます。</p></details>
+  </div>
+</div></section>
+
+<style>
+.contact{background:#1e1c1b;color:#efebe8}
+.contact .en{color:#e39aac}.contact .lead{color:#b8b0ab}.contact a{color:#efebe8}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:36px;align-items:start}
+.cgrid .btn{border-color:#efebe8;color:#efebe8;width:100%;justify-content:space-between;min-height:62px;font-size:16px}
+.cgrid .btn:hover{background:#efebe8;color:#1e1c1b}
+.steps{list-style:none;padding:0;margin:18px 0 0;font-size:14px;color:#b8b0ab}.steps li{padding:6px 0}
+.direct p{margin:0 0 4px;font-size:13px;color:#b8b0ab}.direct .big{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:300;text-decoration:none;margin-bottom:22px;overflow-wrap:anywhere}
+@media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+footer{background:#1e1c1b;color:#8f8782;font-size:12.5px;padding:26px 0;border-top:1px solid #34302d}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}.ft a{color:#b8b0ab}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <span class="en">Contact</span>
+  <h2>まずは無料のヒアリングから。</h2>
+  <p class="lead">ブランドの方向性と、今のスタッフの身だしなみのお悩みをお聞かせください。ヒアリングとお見積もりは無料です。</p>
+  <div class="cgrid">
+    <div>
+      <a class="btn" id="mailBtn" href="mailto:info@globaltouch.jp">メールで相談する</a>
+      <ol class="steps"><li>1. メールでご連絡（会社名・ご担当者名・業種）</li><li>2. 2営業日以内に、ヒアリングの日程をご連絡</li><li>3. オンラインまたは訪問でヒアリング、お見積もり</li></ol>
+    </div>
+    <div class="direct">
+      <p>メール</p><a class="big" href="mailto:info@globaltouch.jp">info@globaltouch.jp</a>
+      <p>電話（施術中は出られないことがあります）</p><a class="big" href="tel:0368870302">03-6887-0302</a>
+    </div>
+  </div>
+</div></section>
+<footer><div class="wrap ft"><img src="../img/logo-white.png" alt="GLOBAL TOUCH" style="height:60px;width:auto;opacity:.9"><a href="../">グローバルタッチ株式会社 会社サイトへ</a><span>© 2026 GLOBAL TOUCH Inc.</span></div></footer>
+
+<script>
+{
+  document.getElementById("mailBtn").href="mailto:info@globaltouch.jp?subject="+encodeURIComponent("【ヘアメイクブランド統一監修】ご相談")+"&body="+encodeURIComponent("会社名：\nご担当者名：\n業種：\nスタッフの人数：\nご相談内容：\n");
+  const hdr=document.getElementById("hdr"),onS=()=>hdr.classList.toggle("solid",scrollY>40);addEventListener("scroll",onS,{passive:true});onS();
+  const r=document.getElementById("rng"),bb=document.getElementById("bb"),bar=document.getElementById("bar");
+  const set=v=>{bb.style.clipPath=`inset(0 ${100-v}% 0 0)`;bar.style.left=v+"%"};r.addEventListener("input",()=>set(+r.value));set(50);
+  const els=document.querySelectorAll(".rv");
+  if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add("in"));
+}
+</script>
+</body>
+</html>
